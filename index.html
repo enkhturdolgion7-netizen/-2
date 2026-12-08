@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eff6ff">
+<title>Ажлын завсарлага — Гар, хүзүүний дасгал</title>
+<style>
+:root{--ink:#172554;--muted:#64748b;--blue:#2563eb;--pale:#eff6ff;--line:#dbeafe;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:#f8fafc;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+header{padding:34px 18px 28px;background:linear-gradient(135deg,#dbeafe,#eef2ff);text-align:center}
+header .tag{display:inline-block;padding:5px 11px;border-radius:30px;background:#fff;color:#1d4ed8;font-size:13px;font-weight:700}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;margin:14px auto 10px;max-width:680px}
+header p{max-width:580px;margin:0 auto;color:#475569}
+main{max-width:850px;margin:24px auto;padding:0 14px 40px}
+.notice{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:16px;padding:14px 16px;margin:18px 0}
+.schedule{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:18px;margin:18px 0}
+.schedule h2,.section-title{font-size:21px;margin:0 0 12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}.pill{background:var(--pale);color:#1d4ed8;border-radius:30px;padding:7px 11px;font-size:13px;font-weight:650}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;overflow:hidden;box-shadow:0 5px 18px #0f172a08}
+.art{height:145px;background:linear-gradient(135deg,#eff6ff,#f5f3ff);display:grid;place-items:center}
+.art svg{width:100%;height:130px;max-width:240px}
+.cardbody{padding:15px}.card h3{margin:0 0 6px;font-size:18px}.card p{margin:5px 0;color:#475569;font-size:14px}
+.count{display:inline-block;margin-top:7px;padding:5px 9px;border-radius:8px;background:#eff6ff;color:#1d4ed8;font-weight:700;font-size:13px}
+.steps{padding-left:20px;margin:8px 0;color:#475569;font-size:14px}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:18px}
+@media(min-width:650px){main{padding-left:20px;padding-right:20px}}
+</style>
+</head>
+<body>
+<header>
+ <span class="tag">Өдөр бүр • 10–15 минут</span>
+ <h1>Компьютерийн ард суудаг хүмүүст зориулсан дасгал</h1>
+ <p>Хүзүү, мөр, бугуйгаа зөөлөн хөдөлгөж, ажлын завсарлагаа зөв ашиглаарай.</p>
+</header>
+<main>
+ <div class="notice"><strong>Сануулах нь:</strong> Дасгалыг хүчлэхгүй, өвдөлтгүй хүрээнд хийнэ. Бадайрал нэмэгдэх, өвдөх эсвэл гар сулрах үед зогсоож эмчид хандаарай.</div>
+ <section class="schedule">
+  <h2>Өдөр тутмын хуваарь</h2>
+  <div class="pills"><span class="pill">Өглөө: 10–15 минут</span><span class="pill">30–60 минут тутам: босож хөдөл</span><span class="pill">Өдөр: 2–3 богино завсарлага</span><span class="pill">Орой: 5–10 минут</span></div>
+ </section>
+ <h2 class="section-title">Хийх 7 дасгал</h2>
+ <div class="grid">
+  <article class="card"><div class="art"><svg viewBox="0 0 240 140" role="img" aria-label="Хүзүү хажуу тийш сунгах зураг"><circle cx="120" cy="38" r="22" fill="#f4c7a1" stroke="#334155" stroke-width="3"/><path d="M102 61 Q120 52 138 61 L154 124 H86Z" fill="#60a5fa" stroke="#334155" stroke-width="3"/><path d="M120 17 Q104 27 105 42" fill="none" stroke="#334155" stroke-width="3"/><path d="M88 36 Q68 28 65 48 M152 36 Q172 28 175 48" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/><path d="M60 40 l5 8 7-7 M180 40 l-5 8-7-7" fill="none" stroke="#2563eb" stroke-width="3"/></svg></div><div class="cardbody"><h3>1. Хүзүү хажуу тийш сунгах</h3><p>Толгойгоо баруун, зүүн тийш зөөлөн хазайлгаж, мөрөө өргөхгүй.</p><span class="count">Тал бүр 10–15 секунд × 2</span></div></article>
+  <article class="card"><div class="art"><svg viewBox="0 0 240 140" role="img" aria-label="Мөр эргүүлэх зураг"><circle cx="120" cy="35" r="19" fill="#f4c7a1" stroke="#334155" stroke-width="3"/><path d="M85 125 Q88 62 120 59 Q152 62 155 125" fill="#a78bfa" stroke="#334155" stroke-width="3"/><path d="M76 62 C48 45 49 91 73 95 M164 62 C192 45 191 91 167 95" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/><path d="M64 88 l10 8 2-12 M176 88 l-10 8-2-12" fill="none" stroke="#2563eb" stroke-width="3"/></svg></div><div class="cardbody"><h3>2. Мөр эргүүлэх</h3><p>Мөрөө чих рүүгээ зөөлөн өргөөд арагш, доош эргүүлнэ.</p><span class="count">Урагш 10, хойш 10 удаа</span></div></article>
+  <article class="card"><div class="art"><svg viewBox="0 0 240 140" role="img" aria-label="Бугуй сунгах зураг"><path d="M40 94 L127 94 L150 72" fill="none" stroke="#f4c7a1" stroke-width="22" stroke-linecap="round"/><path d="M142 78 L170 50 M145 84 L180 63 M145 90 L184 78" fill="none" stroke="#f4c7a1" stroke-width="9" stroke-linecap="round"/><path d="M40 94 L127 94" stroke="#334155" stroke-width="2"/><path d="M175 25 Q200 35 190 55" fill="none" stroke="#2563eb" stroke-width="3"/><path d="M181 27 l-7 0 3 8" fill="none" stroke="#2563eb" stroke-width="3"/></svg></div><div class="cardbody"><h3>3. Бугуй сунгах</h3><p>Гараа урагш сунгаж, нөгөө гараараа алгаа зөөлөн татна. Хүчээр татахгүй.</p><span class="count">Тал бүр 10–15 секунд × 2</span></div></article>
+  <article class="card"><div class="art"><svg viewBox="0 0 240 140" role="img" aria-label="Бугуй эргүүлэх зураг"><path d="M55 85 Q85 55 115 80 L140 100" fill="none" stroke="#f4c7a1" stroke-width="24" stroke-linecap="round"/><path d="M137 97 L164 77 M141 102 L173 91 M143 108 L173 108" stroke="#f4c7a1" stroke-width="9" stroke-linecap="round"/><path d="M80 30 A48 48 0 1 1 55 65" fill="none" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/><path d="M48 54 l7 12 10-8" fill="none" stroke="#2563eb" stroke-width="3"/></svg></div><div class="cardbody"><h3>4. Бугуй эргүүлэх</h3><p>Тохойгоо биедээ ойр байлгаж, бугуйгаа жижиг тойргоор хөдөлгөнө.</p><span class="count">Чиглэл бүрт 10 удаа</span></div></article>
+  <article class="card"><div class="art"><svg viewBox="0 0 240 140" role="img" aria-label="Хуруу нээж хаах зураг"><path d="M88 112 L88 65 Q88 55 96 55 Q104 55 104 65 L104 84 L106 38 Q107 28 115 29 Q123 30 122 40 L121 82 L128 34 Q130 25 138 28 Q146 31 143 41 L137 84 L151 48 Q155 39 163 43 Q171 47 166 57 L151 105 Q143 124 122 124 Q99 124 88 112Z" fill="#f4c7a1" stroke="#334155" stroke-width="3"/><path d="M60 40 Q44 64 60 84 M180 40 Q196 64 180 84" fill="none" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/></svg></div><div class="cardbody"><h3>5. Хуруу нээж хаах</h3><p>Хуруунуудаа дэлгээд, дараа нь хүч гаргалгүй зөөлөн атгаж суллана.</p><span class="count">15–20 удаа</span></div></article>
+  <article class="card"><div class="art"><svg viewBox="0 0 240 140" role="img" aria-label="Нуруу тэнийлгэх зураг"><circle cx="120" cy="28" r="17" fill="#f4c7a1" stroke="#334155" stroke-width="3"/><path d="M120 48 L120 96 M120 60 L83 83 M120 60 L157 83 M120 96 L94 128 M120 96 L146 128" fill="none" stroke="#334155" stroke-width="9" stroke-linecap="round"/><path d="M84 54 Q120 12 156 54" fill="none" stroke="#2563eb" stroke-width="3" stroke-dasharray="5 5"/><path d="M147 48 l9 6-1-11" fill="none" stroke="#2563eb" stroke-width="3"/></svg></div><div class="cardbody"><h3>6. Нуруу, цээж тэнийлгэх</h3><p>Сандал дээр цэх суугаад цээжээ зөөлөн урагш нээж, хэвийн амьсгална.</p><span class="count">5 секунд барьж × 5 удаа</span></div></article>
+  <article class="card"><div class="art"><svg viewBox="0 0 240 140" role="img" aria-label="Алхах зураг"><circle cx="120" cy="25" r="15" fill="#f4c7a1" stroke="#334155" stroke-width="3"/><path d="M120 43 L112 83 L82 108 M113 82 L145 105 M116 54 L83 72 M116 55 L149 68" fill="none" stroke="#334155" stroke-width="9" stroke-linecap="round"/><path d="M65 119 H178" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/><path d="M165 35 l12 0 M171 29 l0 12" stroke="#2563eb" stroke-width="3" stroke-linecap="round"/></svg></div><div class="cardbody"><h3>7. Богино алхалт</h3><p>Сандлаасаа босож, өрөөндөө эсвэл коридорт тайван алхана.</p><span class="count">3–5 минут</span></div></article>
+ </div>
+ <section class="schedule" style="margin-top:20px">
+  <h2>Ажлын байрны жижиг зөвлөмж</h2>
+  <ul class="steps"><li>Дэлгэцээ нүдний түвшинд ойр байрлуул.</li><li>Тохойгоо биедээ ойр, бугуйгаа аль болох шулуун байлга.</li><li>Хулгана, гарын байрлалаа биедээ ойртуул.</li><li>30–60 минут тутам байрлалаа өөрчилж, бага зэрэг алх.</li></ul>
+ </section>
+ <footer>Энэ хуудас нь ерөнхий хөдөлгөөний зөвлөмж бөгөөд эмчийн үзлэгийг орлохгүй.</footer>
+</main>
+</body>
+</html>
